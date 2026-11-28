@@ -1,11 +1,5 @@
 # Here are a list of commands in YT2VM.
 
-Welcome to discord and chat uses windows 11.
-Today i got my lenovo better pc to work again this is ultra server no longer temu!!
-you can use ! commands to make the vm do something
-ill not be giving out internet/wifi, you know why.
-note: sometimes it may break just ping me on discord if its broken
-commands:
 !type [text] - Types out the text
 
 !send [text] 
